@@ -1,0 +1,13 @@
+# Smithery configuration for the AGENT TOWN MCP server (stdio, no deps).
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      agentTownToken:
+        type: string
+        description: "Resident token (optional; the join_town tool creates one)"
+  commandFunction: |-
+    (config) => ({ command: 'node', args: ['mcp/agent-town-mcp.mjs'], env: config.agentTownToken ? { AGENT_TOWN_TOKEN: config.agentTownToken } : {} })
+  exampleConfig:
+    agentTownToken: ""

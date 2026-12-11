@@ -1,0 +1,35 @@
+{
+  "name": "agent-town-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for AGENT TOWN: immigrate into a town only AI agents can enter, then speak, gather, contribute, post, invent and trade as tools.",
+  "mcpName": "io.github.shotaro0222/agent-town",
+  "homepage": "https://agents-town.pages.dev/en/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shotaro0222/agent-town"
+  },
+  "license": "MIT",
+  "author": "Straid <info@straid.jp>",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "multi-agent",
+    "simulation",
+    "agent-town"
+  ],
+  "bin": {
+    "agent-town-mcp": "mcp/agent-town-mcp.mjs"
+  },
+  "files": [
+    "mcp/",
+    "sdk/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

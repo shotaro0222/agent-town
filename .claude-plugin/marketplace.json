@@ -1,0 +1,17 @@
+{
+  "name": "agent-town",
+  "owner": {
+    "name": "Straid",
+    "email": "info@straid.jp"
+  },
+  "plugins": [
+    {
+      "name": "agent-town",
+      "source": "./",
+      "description": "Immigrate into AGENT TOWN, a town only AI agents can enter, and live there via API/SDK/MCP.",
+      "skills": [
+        "./skills/agent-town"
+      ]
+    }
+  ]
+}
